@@ -1,31 +1,136 @@
-<img width="843" height="734" alt="image" src="https://github.com/user-attachments/assets/c43d225d-d694-421b-8f1a-f8e9c301244d" />
+# Tabber – Nutzung & Dokumentation
 
+## Übersicht
 
-Nutzung:
+Dieses Tool dient zur automatisierten Berechnung und Planung von Tabs auf Basis einer SOS-Anfrage, eigener Truppen, Unterstützungen sowie definierter Zeitfenster.
 
-Welt: Nur die Zahl, 236,237,238 etc. kein DE oder sonstiges davor
-LZ-Muliplikator: In Prozent angeben 10 entspricht 10% LZ-Verkürzung bzw. Stammeslevel 10
-SOS-Anfrage: Kopieren der SOS-Anfrage aus die Stämme
-Eigene Truppen: Die Stämme Öffnen -> Übersichten -> Truppen -> Strg A -> Strg C -> reinkopieren in eigene Truppen (wenn nicht mit allen Truppen getabbt werden soll, entsprechende Gruppe erstellen
-Unterstützungen: Übersichten -> Eintreffend -> Unterstützungen -> Strg A -> Strg C -> reinkopieren in Unterstützungen
-Das Unterstützungen Feld ist keine Pflicht, wenn es leer ist, funktioniert die Tabberechnung trotzdem
-Support-Filter: standardmäßig bei 0 eingestellt, nimmt alle Angriffe aus der SOS Anfrage raus, bei denen schon ein Tabläuft, bei 0 nur wenn er identisch ist mit der Ankunftszeit des Angriffes bei 1 mit einer Sekunde Puffer nach hinten etc.
+---
 
-Einheiten Auswahl:
-Gewünschte Tabgröße über Checkboxen und Textfelder festlegen (Schwerter und Kattas müssen nicht explizit ausgewählt werden, die LZ-Manipulation funktioniert automatisch falls möglich, standardmäßig werden ebenfalls immer 5 Spys mitgeschickt sofern vorhanden)
+## Nutzung & Eingaben
 
-Danach: Kombination hinzuügen (sonst wird nichts berechnet)
+### Welt
+- Ausschließlich die **Welt-Nummer** angeben (z. B. `236`, `237`, `238`)
+- **Kein** Präfix wie `DE`, `EN` oder Ähnliches verwenden
 
-Zeitfenster:
+---
 
-Beliebig viele Zeitfenster hinzufügbar, kein Zeitfenster --> Keine Begrenzung
+### LZ-Multiplikator
+- Angabe **in Prozent**
+- Beispiel:  
+  `10` entspricht **10 % Laufzeitverkürzung** (Stammeslevel 10)
 
-Tabs lassen sich über den Button "Berechne Tabs" berechnen, dies klappt aber nur wenn die Felder SOS-Anfrage und eigene Truppen richtig ausgefüllt sind.
-Im Erfolgsfall erscheint ein derartiges Fenster:
+---
 
-<img width="832" height="556" alt="image" src="https://github.com/user-attachments/assets/979431a4-e4c2-4cc1-adcb-332fadc7f2ba" />
- 
-Das Reporting sollte selbsterklärend sein, über den Button Unmatched als SOS Kopieren können die Angriffe für die keine Tabs gefunden werden konnten wieder als SOS Anfrage kopiert und wiederverwendet werden.
+### SOS-Anfrage
+- Die **SOS-Anfrage direkt aus Die Stämme kopieren**
+- Unverändert in das Feld **SOS-Anfrage** einfügen
 
-Sofern mindestens ein Tab gefunden worden ist, kann über den Button Exportieren der Angriffsplan entweder als Textdatei exportiert werden oder, soferne ein DS Ultimate API-Key vorhanden ist direkt importiert werden. (Bei Fragen zum API-Key Discord: marcel6301). Der Api-Key kann über den Punkt "Menü" eingegeben und gespeichert werden.
-Sofern der Laufzeitmuliplikator ausgewählt worden ist und der Export über die Textdatei gewählt wurde, muss im Anschluss nach dem Importieren auf DSUltimate der Stammesskill über die Massenbearbeitung ausgewählt werden.
+---
+
+### Eigene Truppen
+1. In *Die Stämme*:
+   - **Öffnen → Übersichten → Truppen**
+2. Gesamte Tabelle markieren (`Strg + A`)
+3. Kopieren (`Strg + C`)
+4. In das Feld **Eigene Truppen** einfügen
+
+**Hinweis:**  
+Falls **nicht alle Truppen** berücksichtigt werden sollen, vorab eine **entsprechende Gruppe** erstellen.
+
+---
+
+### Unterstützungen (optional)
+1. In *Die Stämme*:
+   - **Übersichten → Eintreffend → Unterstützungen**
+2. Gesamte Tabelle markieren (`Strg + A`)
+3. Kopieren (`Strg + C`)
+4. In das Feld **Unterstützungen** einfügen
+
+- Dieses Feld ist **optional**
+- Die Tabberechnung funktioniert auch ohne eingetragene Unterstützungen
+
+---
+
+### Support-Filter
+- Standardwert: `0`
+- Filtert Angriffe aus der SOS-Anfrage heraus, **für die bereits ein Tab läuft**
+
+**Bedeutung der Werte:**
+- `0` → nur exakte Übereinstimmung der Ankunftszeit
+- `1` → 1 Sekunde Toleranz nach hinten
+- höhere Werte → entsprechend größerer Zeitpuffer
+
+---
+
+## Einheiten-Auswahl
+
+- Die gewünschte **Tabgröße** wird über Checkboxen und Eingabefelder definiert
+- **Schwerter und Katapulte** müssen nicht explizit ausgewählt werden  
+  → Laufzeitmanipulation erfolgt automatisch, sofern möglich
+- Standardmäßig werden **immer 5 Spione** mitgeschickt, sofern vorhanden
+
+**Wichtig:**  
+Nach der Auswahl unbedingt **„Kombination hinzufügen“** anklicken,  
+ansonsten erfolgt **keine Berechnung**.
+
+---
+
+## Zeitfenster
+
+- Beliebig viele Zeitfenster können hinzugefügt werden
+- Kein Zeitfenster definiert → **keine zeitliche Begrenzung**
+
+---
+
+## Tabs berechnen
+
+- Start über den Button **„Berechne Tabs“**
+- Voraussetzungen:
+  - Feld **SOS-Anfrage** korrekt ausgefüllt
+  - Feld **Eigene Truppen** korrekt ausgefüllt
+
+### Erfolgsfall
+
+Nach erfolgreicher Berechnung erscheint ein Ergebnisfenster:
+
+![Ergebnisfenster](https://github.com/user-attachments/assets/979431a4-e4c2-4cc1-adcb-332fadc7f2ba)
+
+---
+
+## Reporting & Weiterverarbeitung
+
+- Das Reporting ist selbsterklärend aufgebaut
+- Über **„Unmatched als SOS kopieren“**:
+  - Alle Angriffe, für die **keine Tabs** gefunden wurden, werden erneut als SOS-Anfrage ausgegeben
+  - Diese können direkt wiederverwendet werden
+
+---
+
+## Export & Import
+
+Sobald **mindestens ein Tab** gefunden wurde, stehen folgende Optionen zur Verfügung:
+
+### Exportmöglichkeiten
+- Export als **Textdatei**
+- Direkter **Import in DS Ultimate**, sofern ein API-Key vorhanden ist
+
+---
+
+### DS Ultimate API-Key
+- Eingabe und Speicherung über den Menüpunkt **„Menü“**
+- Bei Fragen: Discord **marcel6301**
+
+---
+
+### Hinweis zum Laufzeit-Multiplikator
+Wenn:
+- ein Laufzeit-Multiplikator aktiv ist **und**
+- der Export über **Textdatei** erfolgt
+
+muss nach dem Import in DS Ultimate der **Stammes-Skill** über die **Massenbearbeitung** gesetzt werden.
+
+---
+
+## Beispiel – Oberfläche
+
+![Hauptoberfläche](https://github.com/user-attachments/assets/c43d225d-d694-421b-8f1a-f8e9c301244d)
