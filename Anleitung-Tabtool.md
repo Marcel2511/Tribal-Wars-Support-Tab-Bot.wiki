@@ -25,3 +25,7 @@ Im Erfolgsfall erscheint ein derartiges Fenster:
 
 <img width="832" height="556" alt="image" src="https://github.com/user-attachments/assets/979431a4-e4c2-4cc1-adcb-332fadc7f2ba" />
  
+Das Reporting sollte selbsterklärend sein, über den Button Unmatched als SOS Kopieren können die Angriffe für die keine Tabs gefunden werden konnten wieder als SOS Anfrage kopiert und wiederverwendet werden.
+
+Sofern mindestens ein Tab gefunden worden ist, kann über den Button Exportieren der Angriffsplan entweder als Textdatei exportiert werden oder, soferne ein DS Ultimate API-Key vorhanden ist direkt importiert werden. (Bei Fragen zum API-Key Discord: marcel6301). Der Api-Key kann über den Punkt "Menü" eingegeben und gespeichert werden.
+Sofern der Laufzeitmuliplikator ausgewählt worden ist und der Export über die Textdatei gewählt wurde, muss im Anschluss nach dem Importieren auf DSUltimate der Stammesskill über die Massenbearbeitung ausgewählt werden.
